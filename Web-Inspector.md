@@ -1,5 +1,8 @@
 You can inspect web elements easily with Web Inspector.
 
-Press (Ctrl+W) or click Tools->Web Inspector menu to start Inspector.
+* Press (Ctrl+W) or click Tools->Web Inspector menu to start Inspector.
 
-()
+![](https://github.com/nodebotrpa/bot/blob/master/doc/images/inspector-1.jpg)
+
+* Press Start to inspect button to start inspecting. Inspector will be attached all open browsers which is started by NodeBot or will start an empty browser.
+
