@@ -12,3 +12,7 @@ You can inspect web elements easily with Web Inspector.
 
 ![](https://github.com/nodebotrpa/bot/blob/master/doc/images/inspector-3.jpg)
 
+* Click copy button and use at NodeRed flow editor. 
+![](https://github.com/nodebotrpa/bot/blob/master/doc/images/inspector-4.jpg)
+
+You can see window title, properties and dom hierarchy of inspected element. 
