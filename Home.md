@@ -1,1 +1,2 @@
-Welcome to the bot wiki!
+[Connect to NodeBot Server](https://github.com/nodebotrpa/bot/wiki/Connect-Worker)
+
