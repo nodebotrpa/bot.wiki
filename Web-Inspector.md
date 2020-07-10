@@ -6,3 +6,9 @@ You can inspect web elements easily with Web Inspector.
 
 * Press Start to inspect button to start inspecting. Inspector will be attached all open browsers which is started by NodeBot or will start an empty browser.
 
+![](https://github.com/nodebotrpa/bot/blob/master/doc/images/inspector-2.jpg)
+
+* Press Choose Element to inspect element. The web element color will be changed when mouse over. Wait 3 seconds and you will get the result.
+
+![](https://github.com/nodebotrpa/bot/blob/master/doc/images/inspector-3.jpg)
+
